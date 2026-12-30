@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <rect x="0" y="0" width="512" height="512" rx="112" ry="112" fill="#002C42" />
+  <g transform="translate(256 256) scale(1.0000) translate(-256 -256)">
+    <!-- Página Esquerda + Página Direita do Livro Aberto -->
+        <path
+          d="M 256,170 Q 186,134 117,154 L 117,348 Q 186,330 256,368 Q 326,330 395,348 L 395,154 Q 326,134 256,170 Z"
+          fill="none"
+          stroke="#FFFFFF"
+          stroke-width="34"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        />
+        <!-- Lombada central unindo o livro através do eixo vertical -->
+        <line
+          x1="256" y1="170" x2="256" y2="368"
+          stroke="#FFFFFF"
+          stroke-width="34"
+          stroke-linecap="round"
+        />
+        <!-- Recorte azul-marinho (#002C42) idêntico ao do Halter (GYM) para destacar o anel central -->
+        <circle cx="256" cy="256" r="62" fill="#002C42" />
+        <!-- Nó central padronizado do ecossistema NEXUS -->
+        <circle cx="256" cy="256" r="50" fill="#FFFFFF" />
+        <circle cx="256" cy="256" r="34" fill="#8E120A" />
+  </g>
+</svg>
